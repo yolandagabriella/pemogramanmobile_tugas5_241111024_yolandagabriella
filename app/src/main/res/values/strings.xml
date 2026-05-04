@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">GIZIGO</string>
+    <string name="account_details">Account details</string>
+    <string name="reminder_settings">Reminder settings</string>
+    <string name="notification_settings">Notification settings</string>
+    <string name="add_new_food">Add New Food</string>
+    <string name="food_added">Food added!</string>
+    <string name="please_fill_all_fields">Please fill all fields</string>
+    <string name="all_recommendations">All Recommendations</string>
+    <string name="no_food_added">No food added yet.</string>
+</resources>

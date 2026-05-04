@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Apple Body (Light Green) -->
+    <path
+        android:fillColor="#A8D0A4"
+        android:pathData="M50,25 C40,25 30,30 25,40 C20,50 20,70 30,85 C35,95 45,98 50,95 C55,98 65,95 70,85 C80,70 80,50 75,40 C70,30 60,25 50,25 Z" />
+
+    <!-- Leaf (Dark Green) -->
+    <path
+        android:fillColor="#1B3B2B"
+        android:pathData="M50,25 C50,15 55,10 65,12 C60,18 55,25 50,25 Z" />
+
+    <!-- Person Icon (Dark Green) -->
+    <path
+        android:fillColor="#1B3B2B"
+        android:pathData="M50,42 C51.657,42 53,40.657 53,39 C53,37.343 51.657,36 50,36 C48.343,36 47,37.343 47,39 C47,40.657 48.343,42 50,42 Z M54,55 L58,48 L55,45 L50,50 L45,45 L42,48 L46,55 L46,65 L50,60 L54,65 L54,55 Z" />
+
+    <!-- Dumbbells -->
+    <path
+        android:fillColor="#1B3B2B"
+        android:pathData="M38,48 L42,48 M38,46 L38,50 M42,46 L42,50 M58,48 L62,48 M58,46 L58,50 M62,46 L62,50" />
+
+</vector>

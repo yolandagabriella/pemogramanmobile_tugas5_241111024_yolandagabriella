@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Titik saat dipilih (Aktif) -->
+    <item android:state_selected="true">
+        <layer-list>
+            <item android:left="4dp" android:right="4dp">
+                <shape android:shape="oval">
+                    <solid android:color="#4E6E5D" />
+                    <size android:width="10dp" android:height="10dp" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+
+    <!-- Titik saat tidak dipilih (Inaktif) -->
+    <item>
+        <layer-list>
+            <item android:left="4dp" android:right="4dp">
+                <shape android:shape="oval">
+                    <solid android:color="#C5E1A5" />
+                    <size android:width="10dp" android:height="10dp" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>
