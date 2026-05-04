@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <EditText
+        android:id="@+id/etFoodName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Food Name (e.g. Avocado Toast)"
+        android:inputType="textPersonName"
+        android:textColor="@color/dark_green" />
+
+    <EditText
+        android:id="@+id/etFoodKcal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:hint="Calories (kcal)"
+        android:inputType="number"
+        android:textColor="@color/dark_green" />
+
+    <EditText
+        android:id="@+id/etFoodDesc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:hint="Description (e.g. High Fiber • 10 mins)"
+        android:inputType="text"
+        android:textColor="@color/dark_green" />
+
+</LinearLayout>
